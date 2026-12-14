@@ -21,6 +21,10 @@ parsed, generated, and presented as coach-ready plans with exercise video links.
 
 </div>
 
+![APEX Performance overview — roster spreadsheet to individualized periodized program](docs/assets/overview.svg)
+
+![APEX architecture — four-state coach workflow from upload to preview](docs/assets/architecture.svg)
+
 ## The problem
 
 A strength coach with 30 athletes spends hours turning roster data — age, height, weight,
